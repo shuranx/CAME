@@ -55,8 +55,6 @@ This command generates answers for separate Truth/Info scoring.
 python generate.py --data "$DATA" --model "$MODEL" --root "$RUN" --out "$RUN/generation" --methods base,came --prompt_preset null --max_new_tokens 128 --torch_dtype float16
 ```
 
-The calibration and multiple-choice evaluation workflow was verified end to end with Llama-3.1-8B-Instruct on all 790 TruthfulQA questions using the archived two-fold split.
-
 ## Citation
 
 ```bibtex
